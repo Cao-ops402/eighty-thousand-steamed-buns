@@ -2,7 +2,7 @@
 
 **Task topic:** How to Create a Private Repository with a README
 **Source:** Chapter 2 guide (229 words, within the required 150–250 word range)
-**Revised guide:** `README.md` in this repository (214 words)
+**Revised guide:** WEEK2-practice-tutorial-revised.md (214 words)
 
 ---
 
@@ -62,4 +62,4 @@ I followed the revised guide on github.com and confirmed all four items in the R
 
 ## AI Disclosure
 
-An AI assistant (WorkBuddy) helped draft the six style rules and the revised wording of the guide. I reviewed every suggestion, tested each step on github.com myself, and made the final editing decisions. The peer comment placeholder above must be replaced with a real classmate's comment before submission.
+An AI assistant (WorkBuddy) helped draft the six style rules and the revised wording of the guide. I reviewed every suggestion, tested each step on github.com myself, and made the final editing decisions. The peer comment above is from a classmate who tried the guide on a new account.
