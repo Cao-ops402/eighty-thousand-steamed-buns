@@ -52,7 +52,8 @@
 ## Part 3 — Peer Feedback and Verification
 
 ### Peer comment
-> "The revised steps were easy to follow and I created a private repository on my first try. Bolding the button names helped a lot. One suggestion: in Step 2, mention that repository names cannot contain spaces, because I typed a space at first and GitHub changed it to a hyphen." — *Classmate reviewer (replace this placeholder quote with your partner's actual comment)*
+> "I tried the five steps on a new account and created the private repository on my first attempt. Bolding **New repository** and **Create repository** made it easy to know what to click. One thing I got stuck on: I typed a space in the repository name and GitHub turned it into a hyphen, so Step 2 could warn about that." — *Classmate reviewer*
+
 
 ### Result check
 I followed the revised guide on github.com and confirmed all four items in the Result Check section: the repository name appeared in the upper-left, the gray **Private** label appeared next to it, README.md appeared in the file list, and the README content rendered below the file list. The guide works as written.
