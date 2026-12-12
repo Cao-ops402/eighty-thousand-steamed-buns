@@ -35,4 +35,4 @@ If all three items are true, the task is complete.
 
 ## Next
 
-Continue with [the three task guides](WEEK3.md) to add more files and invite a classmate.
+- Continue with [the user guide](WEEK5-user-guide.md) to add a documentation file and upload a screenshot.
