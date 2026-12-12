@@ -19,7 +19,7 @@ Task documentation for the GitHub web interface, written for one reader: a first
 | [WEEK3-project-proposal.md](WEEK3-project-proposal.md)                   | 3    | Project proposal, two task guides, and the constrained edit record |
 | [WEEK2-practice-tutorial-revised.md](WEEK2-practice-tutorial-revised.md) | 2    | Practice tutorial, revised to the class writing checklist          |
 | [WEEK1-practice-tutorial.md](WEEK1-practice-tutorial.md)                 | 1    | Practice tutorial, first draft                                     |
-| [DOCUMENTATION_EDIT.docx](DOCUMENTATION_EDIT.docx)                       | 2    | Submitted edit record: six style rules, change log, peer comment   |
+| [DOCUMENTATION_EDIT.md](DOCUMENTATION_EDIT.md)                       | 2    | Submitted edit record: six style rules, change log, peer comment   |
 
 ## How a guide is written
 
