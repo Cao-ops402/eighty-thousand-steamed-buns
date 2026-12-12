@@ -23,9 +23,8 @@ Add a second Markdown file to the repository you created in the quick start.
 
 ### Check the result
 
-- The file list contains `practice-note.md`.
-- Opening it shows the heading **Practice note** and your sentence as separate lines.
-- The commit message `Add a practice note` appears above the file list.
+Check the file.
+
 
 ## Upload a screenshot for the guide
 
