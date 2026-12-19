@@ -8,7 +8,8 @@ Task documentation for the GitHub web interface, written for one reader: a first
 
 - [Quick start](WEEK4-quick-start.md)
 - [User guide](WEEK5-user-guide.md)
-- FAQ
+- [FAQ](FAQ.md)
+
 ## What is in this repository
 
 
