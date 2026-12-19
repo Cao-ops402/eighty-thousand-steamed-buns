@@ -8,7 +8,7 @@ Task documentation for the GitHub web interface, written for one reader: a first
 
 - [Quick start](WEEK4-quick-start.md)
 - [User guide](WEEK5-user-guide.md)
-
+- FAQ
 ## What is in this repository
 
 
@@ -19,8 +19,10 @@ Task documentation for the GitHub web interface, written for one reader: a first
 | [WEEK3-project-proposal.md](WEEK3-project-proposal.md)                   | 3    | Project proposal, two task guides, and the constrained edit record |
 | [WEEK2-practice-tutorial-revised.md](WEEK2-practice-tutorial-revised.md) | 2    | Practice tutorial, revised to the class writing checklist          |
 | [WEEK1-practice-tutorial.md](WEEK1-practice-tutorial.md)                 | 1    | Practice tutorial, first draft                                     |
-| [DOCUMENTATION_EDIT.md](DOCUMENTATION_EDIT.md)                       | 2    | Submitted edit record: six style rules, change log, peer comment   |
+| [DOCUMENTATION_EDIT.md](DOCUMENTATION_EDIT.md)                           | 2    | Submitted edit record: six style rules, change log, peer comment   |
+| [FAQ.md](FAQ.md)                                                         | 7    | Three verified answers for new readers                             |
 
+ 
 ## How a guide is written
 
 Each page names one task and states the result before the steps, so the reader knows what finishing looks like. Requirements come first, then numbered steps with one action each, with every on-screen label bolded exactly as GitHub prints it. Every page ends with a result check of visible items, because a step is only done when the reader can see it.
