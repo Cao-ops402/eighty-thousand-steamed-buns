@@ -21,7 +21,9 @@ Task documentation for the GitHub web interface, written for one reader: a first
 | [WEEK2-practice-tutorial-revised.md](WEEK2-practice-tutorial-revised.md) | 2    | Practice tutorial, revised to the class writing checklist          |
 | [WEEK1-practice-tutorial.md](WEEK1-practice-tutorial.md)                 | 1    | Practice tutorial, first draft                                     |
 | [DOCUMENTATION_EDIT.md](DOCUMENTATION_EDIT.md)                           | 2    | Submitted edit record: six style rules, change log, peer comment   |
-| [FAQ.md](FAQ.md)                                                         | 7    | Three verified answers for new readers                             |
+| [FAQ.md](FAQ.md)                                                         | 6    | Three verified answers for new readers                             |
+| [WEEK7-agents.md](WEEK7-agents.md)                                       | 7    | Short AI editing instructions and review limits                    |
+| [WEEK7-review-report.md](WEEK7-review-report.md)                         | 7    | AI review decisions, evidence, checks, and limits                  |
 
  
 ## How a guide is written
