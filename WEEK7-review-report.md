@@ -17,7 +17,7 @@
 
 - Session 7 PR: https://github.com/Cao-ops402/eighty-thousand-steamed-buns/pull/1 — merged 2026-12-23 (`2375a85`), 2 changed files, status Merged.
 - Peer feedback: `iminDaybreak` confirmed that the answer about the three visible results matches the guide's "Check the result" section and that the README FAQ link opens the FAQ correctly. I replied in the same Conversation, and both comments are retained.
-- Pass: the rendered `README.md` on main has two working FAQ links; `FAQ.md` has 1 H1, 3 questions and 259 words and matches the local draft; all 8 root files are present; UI labels **Add file**, **Create new file**, **Preview** and **Commit changes** were checked against GitHub Docs, *Creating new files*.
+- Pass: the rendered `README.md` on main has two working FAQ links; `FAQ.md` has 1 H1, 3 questions and 259 words and matches the local draft; all 10 root files are present; UI labels **Add file**, **Create new file**, **Preview** and **Commit changes** were checked against GitHub Docs, *Creating new files*.
 
 ## Limits
 
