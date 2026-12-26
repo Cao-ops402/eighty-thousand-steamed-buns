@@ -29,6 +29,6 @@ Task documentation for the GitHub web interface, written for one reader: a first
 
 Each page names one task and states the result before the steps, so the reader knows what finishing looks like. Requirements come first, then numbered steps with one action each, with every on-screen label bolded exactly as GitHub prints it. Every page ends with a result check of visible items, because a step is only done when the reader can see it.
 
-Reference: GitHub Docs, *Quickstart for repositories*.
+Reference: [GitHub Docs, *Quickstart for repositories*](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories).
 
 I put the account requirements before Step 1, because an unverified email address blocks the task before it starts.
